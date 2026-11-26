@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kho Nhà Tổng Hợp Đà Nẵng — Bất Động Sản Tuyển Chọn Toàn Thành Phố</title>
+  <meta name="description" content="Kho Nhà Tổng Hợp Đà Nẵng - Hệ thống tra cứu nhà phố, biệt thự, đất nền và tin tức thị trường bất động sản tại Hải Châu, Thanh Khê, Sơn Trà, Ngũ Hành Sơn, Cẩm Lệ, Liên Chiểu, Hòa Xuân và Hòa Vang." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container top-bar__inner">
+      <div class="top-bar__info">
+        <span><svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> TP. Đà Nẵng — Cập nhật nguồn hàng mỗi ngày</span>
+        <span class="divider">|</span>
+        <span><svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Hotline: 0905 888 668</span>
+      </div>
+      <div class="top-bar__actions">
+        <button class="btn-link" id="openSavedBtn" type="button">
+          <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          Đã lưu (<span id="savedCount">0</span>)
+        </button>
+        <button class="btn-link" id="openPostModalBtn" type="button">+ Ký gửi nhà đất</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header & Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <a href="#top" class="brand" aria-label="Kho Nhà Tổng Hợp Đà Nẵng">
+        <div class="brand__emblem" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none">
+            <rect x="2" y="2" width="44" height="44" rx="10" stroke="url(#goldGrad)" stroke-width="1.8" fill="#0B192E"/>
+            <path d="M11 34V21L24 11L37 21V34" stroke="url(#goldGrad)" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M18 34V24H30V34" stroke="url(#goldGrad)" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="M24 11V7M8 34H40" stroke="url(#goldGrad)" stroke-width="1.8" stroke-linecap="round"/>
+            <defs>
+              <linearGradient id="goldGrad" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#F5DF9E"/>
+                <stop offset="0.5" stop-color="#D4AF37"/>
+                <stop offset="1" stop-color="#A8821D"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="brand__text">
+          <span class="brand__title">KHO NHÀ TỔNG HỢP</span>
+          <span class="brand__subtitle">ĐÀ NẴNG</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a href="#tin-tuc" class="nav-link" data-nav="tin-tuc">Tin tức</a>
+        <a href="#kho-nha" class="nav-link nav-area" data-area="Hải Châu">Hải Châu</a>
+        <a href="#kho-nha" class="nav-link nav-area" data-area="Thanh Khê">Thanh Khê</a>
+        <a href="#kho-nha" class="nav-link nav-area" data-area="Sơn Trà">Sơn Trà</a>
+        <a href="#kho-nha" class="nav-link nav-area" data-area="Ngũ Hành Sơn">Ngũ Hành Sơn</a>
+        <a href="#kho-nha" class="nav-link nav-area" data-area="Cẩm Lệ">Cẩm Lệ</a>
+        <a href="#kho-nha" class="nav-link nav-area" data-area="Liên Chiểu">Liên Chiểu</a>
+        <a href="#kho-nha" class="nav-link nav-area" data-area="Hòa Xuân">Hòa Xuân</a>
+        <a href="#kho-nha" class="nav-link nav-area" data-area="Hòa Vang">Hòa Vang</a>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Mở menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <div class="container mobile-nav__grid">
+        <a href="#tin-tuc" class="mobile-nav__link" data-nav="tin-tuc">Tin tức</a>
+        <a href="#kho-nha" class="mobile-nav__link nav-area" data-area="Hải Châu">Hải Châu</a>
+        <a href="#kho-nha" class="mobile-nav__link nav-area" data-area="Thanh Khê">Thanh Khê</a>
+        <a href="#kho-nha" class="mobile-nav__link nav-area" data-area="Sơn Trà">Sơn Trà</a>
+        <a href="#kho-nha" class="mobile-nav__link nav-area" data-area="Ngũ Hành Sơn">Ngũ Hành Sơn</a>
+        <a href="#kho-nha" class="mobile-nav__link nav-area" data-area="Cẩm Lệ">Cẩm Lệ</a>
+        <a href="#kho-nha" class="mobile-nav__link nav-area" data-area="Liên Chiểu">Liên Chiểu</a>
+        <a href="#kho-nha" class="mobile-nav__link nav-area" data-area="Hòa Xuân">Hòa Xuân</a>
+        <a href="#kho-nha" class="mobile-nav__link nav-area" data-area="Hòa Vang">Hòa Vang</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero__backdrop" aria-hidden="true"></div>
+      <div class="container hero__content">
+        <div class="hero__copy">
+          <p class="eyebrow">HỆ THỐNG NGUỒN HÀNG CHÍNH CHỦ ĐÀ NẴNG</p>
+          <h1>Kho Nhà Tổng Hợp <span class="gold-shimmer">Đà Nẵng</span></h1>
+          <p class="hero__desc">
+            Trung tâm tổng hợp giỏ hàng nhà phố, biệt thự, đất nền và tin tức thị trường minh bạch tại 8 khu vực trọng điểm:
+            <strong>Hải Châu, Thanh Khê, Sơn Trà, Ngũ Hành Sơn, Cẩm Lệ, Liên Chiểu, Hòa Xuân</strong> và <strong>Hòa Vang</strong>.
+          </p>
+
+          <div class="hero__stats">
+            <div class="stat-item">
+              <strong id="statTotalListings">24</strong>
+              <span>Sản phẩm tuyển chọn</span>
+            </div>
+            <div class="stat-item">
+              <strong>8</strong>
+              <span>Khu vực trọng điểm</span>
+            </div>
+            <div class="stat-item">
+              <strong>100%</strong>
+              <span>Pháp lý sổ hồng rõ ràng</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Search Card -->
+        <form class="search-panel" id="heroSearchForm" aria-label="Tìm kiếm bất động sản">
+          <div class="search-panel__header">
+            <h2>Tra Cứu Kho Nhà Nhanh</h2>
+            <span>Cập nhật mới nhất hôm nay</span>
+          </div>
+          <div class="search-panel__fields">
+            <div class="field-group field-group--full">
+              <label for="searchKeyword">Từ khóa (tên đường, dự án, mã nhà)</label>
+              <input type="text" id="searchKeyword" placeholder="Ví dụ: Bạch Đằng, Nguyễn Tất Thành, Hòa Xuân..." />
+            </div>
+            <div class="field-group">
+              <label for="searchArea">Khu vực</label>
+              <select id="searchArea">
+                <option value="all">Tất cả 8 khu vực</option>
+                <option value="Hải Châu">Hải Châu</option>
+                <option value="Thanh Khê">Thanh Khê</option>
+                <option value="Sơn Trà">Sơn Trà</option>
+                <option value="Ngũ Hành Sơn">Ngũ Hành Sơn</option>
+                <option value="Cẩm Lệ">Cẩm Lệ</option>
+                <option value="Liên Chiểu">Liên Chiểu</option>
+                <option value="Hòa Xuân">Hòa Xuân</option>
+                <option value="Hòa Vang">Hòa Vang</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="searchType">Loại hình</label>
+              <select id="searchType">
+                <option value="all">Tất cả loại hình</option>
+                <option value="Nhà phố">Nhà phố</option>
+                <option value="Biệt thự">Biệt thự</option>
+                <option value="Đất nền">Đất nền</option>
+                <option value="Mặt bằng & Khách sạn">Mặt bằng &amp; Khách sạn</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="searchPrice">Mức giá</label>
+              <select id="searchPrice">
+                <option value="all">Mọi mức giá</option>
+                <option value="under5">Dưới 5 tỷ</option>
+                <option value="5to10">Từ 5 - 10 tỷ</option>
+                <option value="10to20">Từ 10 - 20 tỷ</option>
+                <option value="over20">Trên 20 tỷ</option>
+              </select>
+            </div>
+            <div class="field-group field-group--submit">
+              <button type="submit" class="btn btn--gold btn--full">Tìm Kiếm Ngay</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- 8 Areas Overview Directory -->
+    <section class="section areas-section" id="khu-vuc">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">DANH MỤC KHU VỰC</p>
+            <h2 class="section__title">Phân Khu Bất Động Sản Đà Nẵng</h2>
+          </div>
+          <p class="section__subtitle">Chọn khu vực để lọc nhanh giỏ hàng nhà đất đang giao dịch trong kho tổng hợp.</p>
+        </div>
+        <div class="areas-grid" id="areasGrid">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Property Warehouse Section -->
+    <section class="section warehouse-section" id="kho-nha">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">GIỎ HÀNG ĐANG GIAO DỊCH</p>
+            <h2 class="section__title">Kho Nhà Tổng Hợp Đà Nẵng</h2>
+          </div>
+          <div class="warehouse-controls">
+            <label for="sortSelect" class="sr-only">Sắp xếp theo</label>
+            <select id="sortSelect" class="control-select">
+              <option value="newest">Mới cập nhật</option>
+              <option value="price-asc">Giá: Thấp đến cao</option>
+              <option value="price-desc">Giá: Cao đến thấp</option>
+              <option value="area-desc">Diện tích: Lớn nhất</option>
+            </select>
+            <button type="button" class="btn btn--outline" id="resetFiltersBtn">Đặt lại bộ lọc</button>
+          </div>
+        </div>
+
+        <!-- Area Filter Tabs -->
+        <div class="filter-tabs" id="areaTabs" role="tablist" aria-label="Lọc theo khu vực">
+          <button class="tab-btn is-active" data-area="all" role="tab" aria-selected="true">Tất cả</button>
+          <button class="tab-btn" data-area="Hải Châu" role="tab" aria-selected="false">Hải Châu</button>
+          <button class="tab-btn" data-area="Thanh Khê" role="tab" aria-selected="false">Thanh Khê</button>
+          <button class="tab-btn" data-area="Sơn Trà" role="tab" aria-selected="false">Sơn Trà</button>
+          <button class="tab-btn" data-area="Ngũ Hành Sơn" role="tab" aria-selected="false">Ngũ Hành Sơn</button>
+          <button class="tab-btn" data-area="Cẩm Lệ" role="tab" aria-selected="false">Cẩm Lệ</button>
+          <button class="tab-btn" data-area="Liên Chiểu" role="tab" aria-selected="false">Liên Chiểu</button>
+          <button class="tab-btn" data-area="Hòa Xuân" role="tab" aria-selected="false">Hòa Xuân</button>
+          <button class="tab-btn" data-area="Hòa Vang" role="tab" aria-selected="false">Hòa Vang</button>
+        </div>
+
+        <div class="results-meta" id="resultsMeta">
+          <!-- Populated dynamically -->
+        </div>
+
+        <div class="property-grid" id="propertyGrid">
+          <!-- Populated dynamically by app.js -->
+        </div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/>
+          </svg>
+          <h3>Không tìm thấy sản phẩm phù hợp</h3>
+          <p>Vui lòng thử điều chỉnh khu vực, mức giá hoặc từ khóa tìm kiếm khác.</p>
+          <button type="button" class="btn btn--gold" id="emptyResetBtn">Xem toàn bộ kho nhà</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tin Tuc (News) Section -->
+    <section class="section news-section" id="tin-tuc">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">CẬP NHẬT THỊ TRƯỜNG</p>
+            <h2 class="section__title">Tin Tức Bất Động Sản Đà Nẵng</h2>
+          </div>
+          <div class="news-filters" id="newsFilters">
+            <button type="button" class="chip-btn is-active" data-news-cat="all">Tất cả tin tức</button>
+            <button type="button" class="chip-btn" data-news-cat="Thị trường">Thị trường</button>
+            <button type="button" class="chip-btn" data-news-cat="Hạ tầng">Hạ tầng</button>
+            <button type="button" class="chip-btn" data-news-cat="Pháp lý">Pháp lý</button>
+          </div>
+        </div>
+
+        <div class="news-grid" id="newsGrid">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Consignment Banner -->
+    <section class="section cta-section" id="lien-he">
+      <div class="container">
+        <div class="cta-card">
+          <div class="cta-card__copy">
+            <p class="eyebrow">HỢP TÁC &amp; TƯ VẤN TRỰC TIẾP</p>
+            <h2>Ký Gửi &amp; Tìm Nhà Theo Yêu Cầu Tại Đà Nẵng</h2>
+            <p>
+              Đội ngũ chuyên viên của <strong>Kho Nhà Tổng Hợp Đà Nẵng</strong> hỗ trợ thẩm định giá, kiểm tra quy hoạch,
+              công chứng sang tên trọn gói tại Hải Châu, Thanh Khê, Sơn Trà, Ngũ Hành Sơn, Cẩm Lệ, Liên Chiểu, Hòa Xuân và Hòa Vang.
+            </p>
+          </div>
+          <form class="cta-form" id="contactForm">
+            <div class="cta-form__row">
+              <input type="text" id="contactName" placeholder="Họ và tên của bạn *" required />
+              <input type="tel" id="contactPhone" placeholder="Số điện thoại *" required />
+            </div>
+            <div class="cta-form__row">
+              <select id="contactArea">
+                <option value="Hải Châu">Quan tâm: Hải Châu</option>
+                <option value="Thanh Khê">Quan tâm: Thanh Khê</option>
+                <option value="Sơn Trà">Quan tâm: Sơn Trà</option>
+                <option value="Ngũ Hành Sơn">Quan tâm: Ngũ Hành Sơn</option>
+                <option value="Cẩm Lệ">Quan tâm: Cẩm Lệ</option>
+                <option value="Liên Chiểu">Quan tâm: Liên Chiểu</option>
+                <option value="Hòa Xuân">Quan tâm: Hòa Xuân</option>
+                <option value="Hòa Vang">Quan tâm: Hòa Vang</option>
+              </select>
+              <button type="submit" class="btn btn--gold">Gửi Yêu Cầu Tư Vấn</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <div class="brand">
+          <div class="brand__text">
+            <span class="brand__title">KHO NHÀ TỔNG HỢP ĐÀ NẴNG</span>
+            <span class="brand__subtitle">UY TÍN • MINH BẠCH • CHÍNH CHỦ</span>
+          </div>
+        </div>
+        <p class="footer__desc">
+          Kênh thông tin tổng hợp nhà đất và tin tức thị trường bất động sản Đà Nẵng với giao diện chuẩn mực, dữ liệu kiểm duyệt kỹ lưỡng.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="footer__heading">Khu Vực Hoạt Động</h3>
+        <ul class="footer__links">
+          <li><a href="#kho-nha" class="nav-area" data-area="Hải Châu">Nhà đất Hải Châu</a></li>
+          <li><a href="#kho-nha" class="nav-area" data-area="Thanh Khê">Nhà đất Thanh Khê</a></li>
+          <li><a href="#kho-nha" class="nav-area" data-area="Sơn Trà">Nhà đất Sơn Trà</a></li>
+          <li><a href="#kho-nha" class="nav-area" data-area="Ngũ Hành Sơn">Nhà đất Ngũ Hành Sơn</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer__heading">Khu Vực Mở Rộng</h3>
+        <ul class="footer__links">
+          <li><a href="#kho-nha" class="nav-area" data-area="Cẩm Lệ">Nhà đất Cẩm Lệ</a></li>
+          <li><a href="#kho-nha" class="nav-area" data-area="Liên Chiểu">Nhà đất Liên Chiểu</a></li>
+          <li><a href="#kho-nha" class="nav-area" data-area="Hòa Xuân">Đô thị Hòa Xuân</a></li>
+          <li><a href="#kho-nha" class="nav-area" data-area="Hòa Vang">Nhà đất Hòa Vang</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer__heading">Thông Tin Liên Hệ</h3>
+        <ul class="footer__links">
+          <li><a href="#tin-tuc">Tin tức thị trường</a></li>
+          <li>Trụ sở: 286 Nguyễn Văn Linh, Hải Châu, Đà Nẵng</li>
+          <li>Hotline: 0905 888 668</li>
+          <li>Email: lienhe@khonhadanang.vn</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>&copy; 2026 Kho Nhà Tổng Hợp Đà Nẵng. Tất cả quyền được bảo lưu.</p>
+    </div>
+  </footer>
+
+  <!-- Property / News Detail Modal -->
+  <div class="modal" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" data-close-modal aria-label="Đóng">&times;</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Consign Property Modal -->
+  <div class="modal" id="postModal" role="dialog" aria-modal="true" aria-labelledby="postModalTitle" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog modal__dialog--sm">
+      <button type="button" class="modal__close" data-close-modal aria-label="Đóng">&times;</button>
+      <h2 id="postModalTitle" class="modal__title">Ký Gửi Bất Động Sản Vào Kho</h2>
+      <p class="modal__subtitle">Sản phẩm sẽ hiển thị ngay trong giỏ hàng để khách hàng tra cứu.</p>
+      <form id="postPropertyForm" class="stack-form">
+        <label>
+          <span>Tiêu đề bất động sản *</span>
+          <input type="text" id="postTitle" required placeholder="VD: Nhà 3 tầng mặt tiền Đường 2/9" />
+        </label>
+        <div class="form-row-2">
+          <label>
+            <span>Khu vực *</span>
+            <select id="postArea" required>
+              <option value="Hải Châu">Hải Châu</option>
+              <option value="Thanh Khê">Thanh Khê</option>
+              <option value="Sơn Trà">Sơn Trà</option>
+              <option value="Ngũ Hành Sơn">Ngũ Hành Sơn</option>
+              <option value="Cẩm Lệ">Cẩm Lệ</option>
+              <option value="Liên Chiểu">Liên Chiểu</option>
+              <option value="Hòa Xuân">Hòa Xuân</option>
+              <option value="Hòa Vang">Hòa Vang</option>
+            </select>
+          </label>
+          <label>
+            <span>Loại hình *</span>
+            <select id="postType" required>
+              <option value="Nhà phố">Nhà phố</option>
+              <option value="Biệt thự">Biệt thự</option>
+              <option value="Đất nền">Đất nền</option>
+              <option value="Mặt bằng & Khách sạn">Mặt bằng &amp; Khách sạn</option>
+            </select>
+          </label>
+        </div>
+        <div class="form-row-2">
+          <label>
+            <span>Giá bán (Tỷ VNĐ) *</span>
+            <input type="number" id="postPrice" step="0.1" min="0.5" required placeholder="VD: 6.8" />
+          </label>
+          <label>
+            <span>Diện tích (m²) *</span>
+            <input type="number" id="postSize" min="20" required placeholder="VD: 100" />
+          </label>
+        </div>
+        <div class="form-row-2">
+          <label>
+            <span>Địa chỉ / Tuyến đường *</span>
+            <input type="text" id="postAddress" required placeholder="VD: Phường Bình Thuận" />
+          </label>
+          <label>
+            <span>Hướng</span>
+            <input type="text" id="postDirection" placeholder="VD: Đông Nam" value="Đông Nam" />
+          </label>
+        </div>
+        <label>
+          <span>Mô tả chi tiết</span>
+          <textarea id="postDesc" rows="3" placeholder="Thông tin kết cấu, tiện ích xung quanh, pháp lý..."></textarea>
+        </label>
+        <button type="submit" class="btn btn--gold btn--full">Đăng Lên Kho Nhà</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
