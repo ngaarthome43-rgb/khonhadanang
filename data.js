@@ -52,6 +52,41 @@ window.KHO_NHA_DATA = {
 
   properties: [
     {
+      id: "CL-03",
+      title: "Nhà 3 tầng 3 mê có sân đậu ô tô — An Khê, Cẩm Lệ",
+      area: "Cẩm Lệ",
+      type: "Nhà phố",
+      price: 5.5,
+      priceLabel: "5.x Tỷ",
+      size: 110,
+      spec2Label: "Kết cấu",
+      direction: "3 tầng – 3 mê",
+      spec3Label: "Tiện ích",
+      legal: "3 PN • Sân ô tô",
+      address: "An Khê – Cẩm Lệ (gần Lê Trọng Tấn, khu Quân Đội)",
+      badge: "Giảm sâu 650 triệu",
+      contactName: "Nga Nhà Đẹp",
+      contactPhone: "0901 128 843",
+      images: [
+        "images/cl-03/anh-1.jpg",
+        "images/cl-03/anh-2.jpg",
+        "images/cl-03/anh-3.jpg",
+        "images/cl-03/anh-4.jpg",
+        "images/cl-03/anh-5.jpg",
+        "images/cl-03/anh-6.jpg",
+        "images/cl-03/anh-7.jpg"
+      ],
+      highlights: [
+        "Diện tích 110m², xây dựng 3 tầng – 3 mê mới xây, không gian rộng rãi",
+        "Kiệt ô tô thông, có sân trước đậu ô tô thoải mái",
+        "Công năng đầy đủ: 3 phòng ngủ, phòng khách, phòng thờ",
+        "Bếp riêng, sân sau trồng rau, 2 sân thượng thoáng rộng",
+        "Gần mặt tiền Lê Trọng Tấn, khu dân cư yên tĩnh, an ninh, gần khu Quân Đội",
+        "Chủ đã giảm sâu 650 triệu để cần bán gấp xoay vòng vốn"
+      ],
+      desc: "Nhà mới xây 3 tầng – 3 mê tại An Khê – Cẩm Lệ, gần mặt tiền Lê Trọng Tấn và khu Quân Đội. Kiệt ô tô thông, sân trước đậu ô tô thoải mái, 3 phòng ngủ, phòng khách, phòng thờ, bếp riêng, sân sau trồng rau và 2 sân thượng thoáng rộng. Chủ giảm sâu 650 triệu bán gấp xoay vốn, hỗ trợ xem nhà thực tế và làm việc trực tiếp với chủ."
+    },
+    {
       id: "HC-01",
       title: "Nhà phố 4 tầng mặt tiền Đường 2 Tháng 9",
       area: "Hải Châu",
